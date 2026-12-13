@@ -1,5 +1,7 @@
 # Arch-Ive by SYMETRA — Espejos de carpetas | Folder Mirrors
 
+> **Archivado como proyecto del panel.** El código que usa LioraPan vive ahora en `AA_CentraPan/modules/archive/` (portado a JavaScript). Este repo queda como archivo y como app tkinter independiente, que sigue usando los mismos datos en `%APPDATA%\Arch-Ive`. `archive_api.py` ya no se usa.
+
 [![Python](https://img.shields.io/badge/Python-3.11+-3776ab?logo=python)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 [![GitHub](https://img.shields.io/badge/GitHub-gaduviera%2Farch--ive--gestor-181717?logo=github)](https://github.com/gaduviera/arch-ive-gestor)
