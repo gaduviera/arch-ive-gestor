@@ -1,25 +1,25 @@
 """SYMETRA color palette and UI utilities for Arch-Ive."""
 
 COLORS = {
-    # Carbon backgrounds
-    "carbon_base":     "#111111",
-    "carbon_elevated": "#1A1A1A",
-    "carbon_hover":    "#242424",
+    # Fondos (Navy, Manual R06; las claves conservan el nombre carbon_*)
+    "carbon_base":     "#0A1628",
+    "carbon_elevated": "#11253E",
+    "carbon_hover":    "#183150",
     # Gold accents
-    "gold_primary":    "#C6A85E",
-    "gold_muted":      "#9A7F42",
-    "gold_subtle":     "#4A3A1A",
+    "gold_primary":    "#B8963E",
+    "gold_muted":      "#957C3A",
+    "gold_subtle":     "#3E3C2F",
     # Text
-    "platinum":        "#F5F5F5",
-    "silver":          "#AAAAAA",
-    "smoke":           "#666666",
+    "platinum":        "#E5E7EA",
+    "silver":          "#A3A8B0",
+    "smoke":           "#6D747F",
     # Status
     "success":         "#4CAF50",
     "warning":         "#FFC107",
     "error":           "#F44336",
     # Borders
-    "border_idle":     "#2A2A2A",
-    "border_active":   "#C6A85E",
+    "border_idle":     "#1D3B5F",
+    "border_active":   "#B8963E",
 }
 
 
@@ -51,7 +51,7 @@ def get_color(name: str) -> str:
 
 def gold_gradient() -> tuple[str, str]:
     """Return (start, end) hex colors for the standard gold gradient."""
-    return COLORS["gold_primary"], "#6B5320"
+    return COLORS["gold_primary"], "#6A5C34"
 
 
 def with_opacity(hex_color: str, opacity: float) -> tuple[int, int, int, int]:

@@ -11,7 +11,7 @@ _MUTED  = COLORS["silver"]
 _SMOKE  = COLORS["smoke"]
 
 # Heatmap intensity palette (0 events → 4+ events)
-_HEAT_PALETTE = ["#1A1A1A", "#2A2010", "#4A3A1A", "#9A7F42", "#C6A85E"]
+_HEAT_PALETTE = ["#11253E", "#24292B", "#3E3C2F", "#957C3A", "#B8963E"]
 
 
 def _heat_color(count: int) -> str:
@@ -112,7 +112,7 @@ class ComparisonCanvas(tk.Canvas):
         bar_w = (w - p * 3) // 2
 
         for i, (label, total, color) in enumerate([
-            (self._label_a, a_total, "#9A7F42"),
+            (self._label_a, a_total, "#957C3A"),
             (self._label_b, b_total, _GOLD),
         ]):
             x0 = p + i * (bar_w + p)
@@ -143,7 +143,7 @@ class BarChart(tk.Canvas):
         self.labels = labels if labels else []
         super().__init__(
             parent,
-            bg="#111111",
+            bg="#0A1628",
             highlightthickness=0,
             bd=0,
             width=width,
@@ -176,7 +176,7 @@ class BarChart(tk.Canvas):
         max_bar_height = (canvas_height - padding_top - padding_bottom) * 0.8
 
         for i, v in enumerate(self.data):
-            color = interpolate_color("#C6A85E", "#6B5320", i / max(n - 1, 1))
+            color = interpolate_color("#B8963E", "#6A5C34", i / max(n - 1, 1))
             bar_height = (v / max_val) * max_bar_height
             x0 = padding_x + i * slot_width + gap / 2
             x1 = x0 + bar_width
@@ -192,7 +192,7 @@ class BarChart(tk.Canvas):
                     y0 - 4,
                     text=f"{v:g}",
                     font=("Segoe UI", 8),
-                    fill="#F5F5F5",
+                    fill="#E5E7EA",
                     tags="chart",
                 )
 
@@ -202,7 +202,7 @@ class BarChart(tk.Canvas):
                     canvas_height - padding_bottom + 10,
                     text=self.labels[i],
                     font=("Segoe UI", 8),
-                    fill="#AAAAAA",
+                    fill="#A3A8B0",
                     tags="chart",
                 )
 

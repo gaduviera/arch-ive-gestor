@@ -28,34 +28,34 @@ class TestColorPalette:
 
     def test_branding_values(self):
         from ui.theme import COLORS
-        assert COLORS["carbon_base"] == "#111111"
-        assert COLORS["carbon_elevated"] == "#1A1A1A"
-        assert COLORS["gold_primary"] == "#C6A85E"
-        assert COLORS["platinum"] == "#F5F5F5"
+        assert COLORS["carbon_base"] == "#0A1628"
+        assert COLORS["carbon_elevated"] == "#11253E"
+        assert COLORS["gold_primary"] == "#B8963E"
+        assert COLORS["platinum"] == "#E5E7EA"
 
 
 class TestHexToRgb:
     def test_basic_conversion(self):
         from ui.theme import hex_to_rgb
-        assert hex_to_rgb("#C6A85E") == (198, 168, 94)
+        assert hex_to_rgb("#B8963E") == (184, 150, 62)
 
     def test_black(self):
         from ui.theme import hex_to_rgb
-        assert hex_to_rgb("#111111") == (17, 17, 17)
+        assert hex_to_rgb("#0A1628") == (10, 22, 40)
 
     def test_white_equivalent(self):
         from ui.theme import hex_to_rgb
-        assert hex_to_rgb("#F5F5F5") == (245, 245, 245)
+        assert hex_to_rgb("#E5E7EA") == (229, 231, 234)
 
 
 class TestRgbToHex:
     def test_basic_conversion(self):
         from ui.theme import rgb_to_hex
-        assert rgb_to_hex(198, 168, 94) == "#C6A85E"
+        assert rgb_to_hex(184, 150, 62) == "#B8963E"
 
     def test_roundtrip(self):
         from ui.theme import hex_to_rgb, rgb_to_hex
-        original = "#1A1A1A"
+        original = "#11253E"
         r, g, b = hex_to_rgb(original)
         assert rgb_to_hex(r, g, b) == original
 
@@ -79,7 +79,7 @@ class TestGetColor:
     def test_returns_hex(self):
         from ui.theme import get_color
         result = get_color("gold_primary")
-        assert result == "#C6A85E"
+        assert result == "#B8963E"
 
     def test_unknown_key_raises(self):
         from ui.theme import get_color
@@ -91,15 +91,15 @@ class TestGoldGradient:
     def test_returns_two_colors(self):
         from ui.theme import gold_gradient
         start, end = gold_gradient()
-        assert start == "#C6A85E"
-        assert end == "#6B5320"
+        assert start == "#B8963E"
+        assert end == "#6A5C34"
 
 
 class TestWithOpacity:
     def test_returns_rgba_tuple(self):
         from ui.theme import with_opacity
-        result = with_opacity("#C6A85E", 0.6)
-        assert result == (198, 168, 94, 153)  # 0.6 * 255 = 153
+        result = with_opacity("#B8963E", 0.6)
+        assert result == (184, 150, 62, 153)  # 0.6 * 255 = 153
 
     def test_full_opacity(self):
         from ui.theme import with_opacity

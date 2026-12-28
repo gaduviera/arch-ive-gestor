@@ -122,10 +122,10 @@ def export_report_pdf(
     )
 
     # SYMETRA colors
-    GOLD   = colors.HexColor("#C6A85E")
-    DARK   = colors.HexColor("#111111")
-    PANEL  = colors.HexColor("#1A1A1A")
-    LIGHT  = colors.HexColor("#F5F5F5")
+    GOLD   = colors.HexColor("#B8963E")
+    DARK   = colors.HexColor("#0A1628")
+    PANEL  = colors.HexColor("#11253E")
+    LIGHT  = colors.HexColor("#E5E7EA")
 
     buf = io.BytesIO()
     doc = SimpleDocTemplate(
@@ -190,7 +190,7 @@ def export_report_pdf(
             ("TEXTCOLOR",  (0, 1), (-1, -1), LIGHT),
             ("FONTSIZE",   (0, 1), (-1, -1), 7),
             ("ROWBACKGROUNDS", (0, 1), (-1, -1), [DARK, PANEL]),
-            ("GRID",       (0, 0), (-1, -1), 0.25, colors.HexColor("#2A2A2A")),
+            ("GRID",       (0, 0), (-1, -1), 0.25, colors.HexColor("#1D3B5F")),
             ("ALIGN",      (0, 0), (-1, -1), "LEFT"),
             ("VALIGN",     (0, 0), (-1, -1), "MIDDLE"),
             ("TOPPADDING", (0, 0), (-1, -1), 3),

@@ -83,10 +83,10 @@ Selector:
 
 Colores:
 
-- Carbon Black: #111111
-- Gold Accent: #C6A85E
-- Gray Dark: #1A1A1A
-- White Soft: #F5F5F5
+- Navy Profundo: #0A1628
+- Dark Gold: #B8963E
+- Panel (Navy + Azul Acero): #11253E
+- Gris Frío: #E5E7EA
 
 ---
 

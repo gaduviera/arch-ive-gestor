@@ -183,7 +183,7 @@ class SyncTab(tk.Frame):
         logf.pack(fill="both", expand=True)
         sb = tk.Scrollbar(logf)
         sb.pack(side="right", fill="y")
-        self.log = tk.Text(logf, font=F_MONO, bg="#0D0D0D", fg=C_TEXT, relief="flat", bd=0,
+        self.log = tk.Text(logf, font=F_MONO, bg="#0A1628", fg=C_TEXT, relief="flat", bd=0,
                            wrap="none", height=8, yscrollcommand=sb.set, state="disabled")
         self.log.pack(fill="both", expand=True)
         sb.config(command=self.log.yview)

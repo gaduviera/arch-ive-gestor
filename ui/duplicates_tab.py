@@ -5,11 +5,11 @@ from tkinter import filedialog, messagebox
 
 from core.duplicates import DuplicateFinder, archive_copy
 
-C_BG    = "#111111"
-C_PANEL = "#1A1A1A"
-C_GOLD  = "#C6A85E"
-C_TEXT  = "#F5F5F5"
-C_MUTED = "#888888"
+C_BG    = "#0A1628"
+C_PANEL = "#11253E"
+C_GOLD  = "#B8963E"
+C_TEXT  = "#E5E7EA"
+C_MUTED = "#898F99"
 
 FONT_LABEL = ("Segoe UI", 9)
 FONT_BTN   = ("Segoe UI", 9, "bold")
@@ -355,7 +355,7 @@ class DuplicatesTab(tk.Frame):
             btn.config(fg="#C0504D", activeforeground=C_BG,
                        activebackground="#C0504D", cursor="hand2", state="normal")
         else:
-            btn.config(fg="#555555", activeforeground="#555555",
+            btn.config(fg="#5D6572", activeforeground="#5D6572",
                        activebackground=C_PANEL, cursor="", state="disabled")
 
     # ── Helpers ───────────────────────────────────────────────────────────────
